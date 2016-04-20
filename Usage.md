@@ -24,4 +24,9 @@ class Project < ActiveRecord::Base
 end
 ```
 
+You can also generate a new resource with:
+```
+rails g treelify:resource [resource_name]
+```
+
 > For more information about `acts_as_resource` check this page: [ LINK_TO_THE_DOCUMENTATION ]
