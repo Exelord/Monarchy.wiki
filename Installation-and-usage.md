@@ -1,4 +1,30 @@
-# Feel like at home
+# Installation
+Add this line to your application's Gemfile:
+
+```ruby
+gem 'treelify'
+```
+
+And then execute:
+
+    $ bundle
+
+To create initials migrations and necessary files run:
+```
+rails g treelify:setup
+```
+
+This will create for you:
+
+1. Migrations:
+  - `treelify_create_users`
+  - `treelify_create_hierarchis`
+  - `treelify_create_memberships`
+2. Configuration file in `config/initializers/treelify`
+3. Default `User` model (optional)
+
+
+# Usage
 The only think you have to do is mark models to be one of part of Treelify.
 
 You can use 2 available markers:
