@@ -16,8 +16,13 @@ You can pass an options to `acts_as_resource`:
   This let you directly assign parent when you assign an association,
   eg:
   ``` ruby
-  resource.update(project: Project.last)
-  resource.parent  # returns Project.last
+  class Task << ActiveRecord::Base
+    acts_as_resource parent_as: :project
+    belongs_to: :project
+  end
+
+  task.update(project: Project.last)
+  task.parent  # returns Project.last
   ```
 
 ## Methods
