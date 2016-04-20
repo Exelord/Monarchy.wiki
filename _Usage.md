@@ -14,7 +14,7 @@ class User < ActiveRecord::Base
 end
 ```
 
-> For more information about `acts_as_user` check this page: [ LINK_TO_THE_DOCUMENTATION ]
+> Check documentation of [Acts as user] (https://github.com/Exelord/Treelify/wiki/Acts-as-user)
 
 ## Acts as resource
 For all models that you want to be accessible for users add `acts_as_resource`.
@@ -29,4 +29,4 @@ You can also generate a new resource with:
 rails g treelify:resource [resource_name]
 ```
 
-> For more information about `acts_as_resource` check this page: [ LINK_TO_THE_DOCUMENTATION ]
+> Check documentation of [Acts as resource] (https://github.com/Exelord/Treelify/wiki/Acts-as-resource)
