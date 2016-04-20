@@ -11,7 +11,7 @@ end
 
 ##### - Options
 You can pass an options to `acts_as_resource`:
-- `parent_as: :[association_name]`
+- `parent_as: :association_name`
 
   This let you directly assign parent when you assign an association,
   eg:
@@ -20,7 +20,8 @@ You can pass an options to `acts_as_resource`:
   resource.parent  # returns Project.last
   ```
 
-___
+## Methods
+
 #### #parent
 You can easily assign parent by using `parent=` method, eg:
 ``` ruby
