@@ -1,6 +1,6 @@
 To generate a new resource you can use:
 ```
-rails g treelify:resource [resource_name]
+rails g monarchy:resource [resource_name]
 ```
 or add to an existing model `acts_as_resource`, eg:
 ```ruby
