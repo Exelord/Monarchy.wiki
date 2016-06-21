@@ -2,7 +2,7 @@
 Add this line to your application's Gemfile:
 
 ```ruby
-gem 'treelify'
+gem 'monarchy'
 ```
 
 And then execute:
@@ -11,7 +11,7 @@ And then execute:
 
 To create initials migrations and necessary files run:
 ```
-rails g treelify:setup
+rails g monarchy:setup
 ```
 
 This will create for you:
