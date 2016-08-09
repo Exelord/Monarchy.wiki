@@ -56,9 +56,22 @@ You can select all resources accessible for specyfic user by using scope: `acces
 Resource.accessible_for(current_user)   # returns [resource1, resource2, resource5]
 ```
 
+## Scopes
+
 #### .in
 You can select all resources scoped into another by using scope: `in`, eg:
 ``` ruby
 Resource.in(Project.first) # returns [resource1, resource5]
 ```
 It will returns for you all `resources` which parent is `Project.first`
+
+## Relations
+
+#### members
+Return all members explicitly granted to the resource.
+
+#### users
+Returns all users which have been granted explicitly to the resource.
+
+#### hierarchy
+Returns a hierarchy model of the resource. (DO NOT USE UNLESS IS NECESSARY)
