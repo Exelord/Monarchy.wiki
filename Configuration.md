@@ -30,3 +30,5 @@ end
 
 ## Access control:
 - `member_force_revoke` - `boolean` - After destroying member, delete all members for that user below the member's resource. `false` by default
+
+- `restricted_role_names` - `Array of Strings` - Experimental. Do not inherit access from this roles
