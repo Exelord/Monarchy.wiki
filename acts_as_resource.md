@@ -75,3 +75,8 @@ Returns all users which have been granted explicitly to the resource.
 
 #### hierarchy
 Returns a hierarchy model of the resource. (DO NOT USE UNLESS IS NECESSARY)
+
+## Flags
+Every class which is actually the resource (`acts_as_resource`) has a flag available.
+### acting_as_resource?
+If model class has `acts_as_resource` it returns `true` otherwise method is undefined.
