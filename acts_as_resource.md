@@ -50,13 +50,13 @@ resource.children   # returns [child1, child2, child3]
 ```
 Children can be only models that have `acts_as_resource`
 
+## Scopes
+
 #### .accessible_for
 You can select all resources accessible for specyfic user by using scope: `accessible_for`, eg:
 ``` ruby
 Resource.accessible_for(current_user)   # returns [resource1, resource2, resource5]
 ```
-
-## Scopes
 
 #### .in
 You can select all resources scoped into another by using scope: `in`, eg:
