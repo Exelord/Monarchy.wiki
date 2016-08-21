@@ -12,7 +12,7 @@ Monarchy.configure do |config|
   config.role_class_name = 'Monarchy::Role'
   # config.user_class_name = 'User'
 
-  # config.member_force_revoke = true
+  # config.member_force_revoke = false
 end
 ```
 
