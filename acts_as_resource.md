@@ -18,7 +18,7 @@ You can pass an options to `acts_as_resource`:
   ``` ruby
   class Task << ActiveRecord::Base
     acts_as_resource parent_as: :project
-    belongs_to: :project
+    belongs_to :project
   end
 
   task.update(project: Project.last)
@@ -37,7 +37,7 @@ and read value by using `parent` method:
 resource.parent   # returns Project.last
 ```
 
-Parents can be only models that have `acts_as_resource`
+Parents can be only models which have `acts_as_resource`
 
 #### #children
 You can easily assign children by using `children=` method, eg:
@@ -48,9 +48,19 @@ and read value by using `parent` method:
 ``` ruby
 resource.children   # returns [child1, child2, child3]
 ```
-Children can be only models that have `acts_as_resource`
+Children can be only models which have `acts_as_resource`
 
-## Scopes
+#### #ensure_hierarchy
+It creates a hierarchy for resource model if it not exist and `automatic_hierarchy` flag is set to true.
+If you want to bypass `automatic_hierarchy` flag you can pass `true` to the method params.
+
+#### .default_role_name
+Returns default role name for the class
+
+#### .default_role
+Returns default role object `Monarchy::Role` for the class
+
+### Scopes:
 
 #### .accessible_for
 You can select all resources accessible for specyfic user by using scope: `accessible_for`, eg:
@@ -63,20 +73,22 @@ You can select all resources scoped into another by using scope: `in`, eg:
 ``` ruby
 Resource.in(Project.first) # returns [resource1, resource5]
 ```
-It will returns for you all `resources` which parent is `Project.first`
+It will return for you all `resources` which parent is `Project.first`
 
 ## Relations
 
-#### members
+#### #members
 Return all members explicitly granted to the resource.
 
-#### users
+#### #users
 Returns all users which have been granted explicitly to the resource.
 
-#### hierarchy
+#### #hierarchy
 Returns a hierarchy model of the resource. (DO NOT USE UNLESS IS NECESSARY)
 
 ## Flags
-Every class which is actually the resource (`acts_as_resource`) has a flag available.
-### acting_as_resource?
-If model class has `acts_as_resource` it returns `true` otherwise method is undefined.
+Every class which is actually the resource (`acts_as_resource`) has available flags.
+### .acting_as_resource
+If a model class has `acts_as_resource` it returns `true` otherwise method is undefined.
+### .parentize_name
+If a model class has `acts_as_resource` it returns class name of the parent if has been set by 'parent_as' option.
