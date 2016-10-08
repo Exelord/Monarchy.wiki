@@ -17,12 +17,14 @@ rails g monarchy:setup
 This will create for you:
 
 1. Migrations:
-  - `treelify_create_users`
-  - `treelify_create_hierarchis`
-  - `treelify_create_memberships`
-2. Configuration file in `config/initializers/treelify`
+  - `monarchy_create_users`
+  - `monarchy_create_hierarchies`
+  - `monarchy_create_memberships`
+2. Configuration file in `config/initializers/monarchy`
 3. Default `User` model (optional)
 
 **If you want to use your current `User` model just skip generation of: **
- - `db/migrate/treelify_create_users.rb`
+ - `db/migrate/monarchy_create_users.rb`
  - `app/models/user.rb`
+
+And add to your current `User` model `acts_as_user`
